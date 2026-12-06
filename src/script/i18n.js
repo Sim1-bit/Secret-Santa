@@ -4,42 +4,16 @@ var components;
 var folder;
 var page;
 
-async function cardPage()
-{
-  components = ["card","types","grades","colors","effects"];
-  folder = 'card-builder';
-}
-
-async function deckPage() {
-  components = ["deck", "types", "grades", "colors", "effects"];
-  folder = 'deck-builder';
-}
-
-
 async function loadData() {
   contents = {};
   for(const comp of components){
-      const res = await fetch(path + `data/${folder}/${comp}.json`);
+      const res = await fetch(path + `data/${comp}.json`);
       const data = await res.json();
 
       contents[comp] = data;
   }
 
   writeContents();
-}
-
-function createJson(object, fileName)
-{
-  const json = JSON.stringify(object, null, 2);
-  const blob = new Blob([json], { type: "application/json" });
-  const url = URL.createObjectURL(blob);
-
-  const link = document.createElement("a");
-  link.href = url;
-  link.download = fileName + ".json";
-  link.click();
-
-  URL.revokeObjectURL(url);
 }
 
 function writeContents() {
@@ -58,12 +32,10 @@ function writeContents() {
 async function startPage(auxPage) {
   page = auxPage;
   switch(page){
-    case "Card":
-      cardPage();
-      break;
-    case "Deck":
-      deckPage();
+    case ("secret-santa"):
+      components = ["secret-santa"]; // json that will be loaded for this page
+      folder = 'secret-santa';
       break;
   }
-  loadData();
+  await loadData();
 }
