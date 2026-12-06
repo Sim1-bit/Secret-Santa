@@ -1,0 +1,74 @@
+{
+    "effects":
+    {
+        "damage": 
+        {
+            "id" : "damage",
+            "name": "Damage",
+            "value": "Valore di Attacco",
+            "target": "Target (Giocatore che riceve il danno)"
+            
+        },
+        "defence": 
+        {
+            "id" : "defence",
+            "name": "Defence",
+            "value": "Valore di Difesa",
+            "target": "Target (Giocatore che riceve la difesa)"
+        },
+        "attboost": 
+        {
+            "id" : "attBoost",
+            "name": "Attack Boost",
+            "value": "Valore di Boost dell'attaco",
+            "target": "Target (Giocatore che riceve il modificatore di attacco)"
+        },
+        "defboost": 
+        {
+            "id" : "defBoost",
+            "name": "Defence Boost",
+            "value": "Valore di Boost della difesa",
+            "target": "Target (Giocatore che riceve il modificatore di difesa)"
+        },
+        "draw": 
+        {
+            "id" : "draw",
+            "name": "Draw",
+            "value": "Quantità di carte da pescare",
+            "target": "Target (Giocatore che pesca le carte)"
+        },
+        "drop": 
+        {
+            "id" : "drop",
+            "name": "Drop",
+            "value": "Quantità di carte da far cadere dalla mano",
+            "target": "Target (Giocatore che scarta la carta)"
+        },
+        "discard": 
+        {
+            "id" : "discard",
+            "name": "Discard",
+            "value": "Quantità di carte da togliere dalla cima del mazzo",
+            "target": "Target (Giocatore che scarta la carta)"
+        },
+        "heal": 
+        {
+            "id" : "heal",
+            "name": "Heal",
+            "value": "Quantità di vita recuperata",
+            "target": "Target (Giocatore che riceve i punti vita)"
+        },
+        "status":
+        {
+            "id" : "status",
+            "name": "Status",
+            "value": "Durata dello status",
+            "target": "Target (Giocatore che riceve lo status)"
+        }
+    },
+    "targets": 
+    [
+        "Se stesso",
+        "Avversario"
+    ]
+}
